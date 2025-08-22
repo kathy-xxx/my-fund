@@ -1,0 +1,47 @@
+❌ WebDriver error: Message: unknown error: net::ERR_CONNECTION_REFUSED
+  (Session info: chrome=138.0.7204.183)
+Stacktrace:
+#0 0x5fa2e7e0872a <unknown>
+#1 0x5fa2e78d2120 <unknown>
+#2 0x5fa2e78c9027 <unknown>
+#3 0x5fa2e78ba368 <unknown>
+#4 0x5fa2e78bc04d <unknown>
+#5 0x5fa2e78ba6eb <unknown>
+#6 0x5fa2e78ba10a <unknown>
+#7 0x5fa2e78b9e15 <unknown>
+#8 0x5fa2e78b7dd6 <unknown>
+#9 0x5fa2e78b858a <unknown>
+#10 0x5fa2e78d55e9 <unknown>
+#11 0x5fa2e796ece5 <unknown>
+#12 0x5fa2e7948212 <unknown>
+#13 0x5fa2e796e0cc <unknown>
+#14 0x5fa2e7947fe3 <unknown>
+#15 0x5fa2e79143ed <unknown>
+#16 0x5fa2e79157b1 <unknown>
+#17 0x5fa2e7dce72f <unknown>
+#18 0x5fa2e7dd27e8 <unknown>
+#19 0x5fa2e7db58c2 <unknown>
+#20 0x5fa2e7dd2f8e <unknown>
+#21 0x5fa2e7d9c19e <unknown>
+#22 0x5fa2e7df6e18 <unknown>
+#23 0x5fa2e7df7028 <unknown>
+#24 0x5fa2e7e0788c <unknown>
+#25 0x737484255ac3 <unknown>
+
+Waiting for login modal... Attempt 2/3
+Login modal not found. Restarting browser in 10 seconds...
+Waiting for login modal... Attempt 3/3
+Login modal not found. Restarting browser in 10 seconds...
+🚫 Failed to detect login modal after retries. Exiting.
+Waiting for login modal... Attempt 1/3
+Extracted a new record.
+Saved local history: ../web/public/bond_values_complete.json (records=20)
+Waiting for login modal... Attempt 1/3
+Extracted a new record.
+Saved local history: ../web/public/bond_values_complete.json (records=20)
+Waiting for login modal... Attempt 1/3
+Extracted a new record.
+Saved local history: ../web/public/bond_values_complete.json (records=21)
+Waiting for login modal... Attempt 1/3
+Extracted a new record.
+Saved local history: ../web/public/bond_values_complete.json (records=22)
